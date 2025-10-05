@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-color: palevioletred;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+           
+        }h1{
+            text-align: center;
+            color: pink;
+            font-family: "Dancing Script", cursive;
+        }
+        #yes {
+            background-color: green;
+            color: white;
+            font-family: "Dancing Script", cursive;
+            font-size: xx-large;
+        }
+
+        #no {
+            background-color: red;
+            color: white;
+            position: relative;
+            font-family: "Dancing Script", cursive;
+            font-size: xx-large;
+           text-align: center;
+          
+        }
+        button {
+            font-size: 18px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+       
+        
+       
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" type="image/jpg" href="catt.jpg">
+    <title>Please</title>
+</head>
+<body>
+    
+    
+    <H1 style="margin-top: 20%;">Can you be my date on Feb 14?</H1>
+    <button  id="yes" onclick="goToNextPage()">Yes</button>
+    <button id="no" onmouseover="moveButton()">No</button>
+
+    <script>
+        function moveButton() {
+            
+            const noButton = document.getElementById("no");
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 100);
+            noButton.style.position = "absolute";
+            noButton.style.left = x + "px";
+            noButton.style.top = y + "px";
+        }
+
+        function goToNextPage() {
+            window.location.href = "canyou2.html";
+        }
+    </script>
+
+</body>
+</html>
